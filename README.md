@@ -1,5 +1,16 @@
 # 💫 About Me:
-I am Abid Hussain, a passionate Full Stack Developer and Programmer from Pakistan with a strong interest in building modern, scalable, and user-friendly web and mobile applications. I have hands-on experience with HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, Flutter, Python, Three.js, Tailwind CSS, and modern web technologies. I also have knowledge of UI/UX design principles, allowing me to create clean and intuitive interfaces when needed. I enjoy solving complex problems, exploring new technologies, and continuously improving my skills to develop high-performance digital solutions that deliver excellent user experiences.<br>
+I am **Abid Hussain**, a passionate **Full Stack Developer**, **AI Developer**, and **Programmer** from Pakistan with a strong passion for building modern, scalable, and intelligent web applications powered by Artificial Intelligence.
+
+My expertise spans **AI & Machine Learning**, **Prompt Engineering**, **Natural Language Processing (NLP)**, **Large Language Models (LLMs)**, **Transformers**, **Scikit-learn**, **Hugging Face**, **OpenAI API**, **LangChain**, **LangGraph**, **Retrieval-Augmented Generation (RAG)**, **Chroma**, and **Pinecone**, enabling me to build advanced AI agents, chatbots, and intelligent automation systems.
+
+On the frontend, I work with **HTML**, **CSS**, **JavaScript**, **TypeScript**, **React**, **Remix**, **React Router**, and **Tailwind CSS** to create modern, responsive, and user-friendly interfaces.
+
+For backend development, I use **Node.js**, **Express.js**, **FastAPI**, **Flask**, **MongoDB**, **MySQL**, **REST APIs**, and **Streamlit** to develop secure, scalable, and high-performance applications.
+
+I am also experienced with modern development tools and workflows, including **Docker**, **Git**, **GitHub**, **JSON**, **n8n**, **Supabase**, **Vercel**, and the **MERN Stack**, allowing me to build, deploy, and automate complete production-ready solutions.
+
+My primary programming languages are **Python**, **JavaScript**, **TypeScript**, and **SQL**. I enjoy solving complex problems, exploring emerging technologies, and continuously improving my skills to build innovative, efficient, and scalable software. My goal is to develop AI-powered applications and modern digital solutions that deliver exceptional performance and outstanding user experiences.
+<br>
 
 
 # 💻 Tech Stack:
